@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ambiguity Detection in SRS Documents using RoBERTa
 
 **NLP-based tool for automatically detecting and classifying ambiguities** in Software Requirements Specification (SRS) documents.  
@@ -151,3 +152,7 @@ We selected **RoBERTa-base** because:
 ## License
 
 MIT
+=======
+# Ambiguity-Detection
+Automated ambiguity detection in SRS documents using NLP
+>>>>>>> d56f0407ba9e8a2ec6a98df04c3c7c25792a7093
